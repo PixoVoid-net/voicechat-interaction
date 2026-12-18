@@ -1,0 +1,18 @@
+# Process microphone packets from voice chat groups.
+enable_group_voice: false
+
+# Process whisper microphone packets.
+enable_whisper_voice: false
+
+# When false, sneaking players do not trigger vibration events.
+enable_sneak_voice: false
+
+# Minimum RMS audio level in dBFS. Valid range: -127 to 0.
+# A value closer to zero is less sensitive.
+activation_db_threshold: -50
+
+# Initial toggle state for players without a stored preference.
+toggle_default_state: true
+
+# Minimum time between triggers per player, measured in server ticks.
+activation_cooldown_ticks: 20

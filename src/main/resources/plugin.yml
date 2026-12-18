@@ -1,0 +1,28 @@
+name: VoiceChat-Interaction
+version: 2.0.0
+main: dev.pixovoid.voicechatinteraction.VoiceChatInteractionPlugin
+api-version: "26.1"
+folia-supported: true
+prefix: PixoVoid
+authors:
+  - PixoVoid.dev
+description: Connect Simple Voice Chat microphone activity to Minecraft vibration events.
+website: https://pixovoid.dev
+depend:
+  - voicechat
+commands:
+  voicechat_interaction:
+    description: Manage VoiceChat Interaction.
+    usage: /voicechat_interaction <toggle|reload> [player]
+    aliases:
+      - vci
+permissions:
+  voicechat_interaction.command:
+    description: Toggle your own voice interaction.
+    default: op
+  voicechat_interaction.command.others:
+    description: Toggle voice interaction for another player.
+    default: op
+  voicechat_interaction.command.reload:
+    description: Reload plugin configuration and messages.
+    default: op

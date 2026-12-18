@@ -1,0 +1,20 @@
+# Default English messages for PixoVoid VoiceChat Interaction.
+
+only_players: "This command can only be used by players."
+bridge_not_loaded: "Simple Voice Chat integration is not available."
+usage: "&eUsage: /vci toggle [player] | /vci reload"
+unknown_command: "&cUnknown subcommand. Use /vci toggle [player] or /vci reload."
+
+no_permission_self: "&cYou do not have permission to toggle your own interaction."
+no_permission_others: "&cYou do not have permission to toggle other players."
+no_permission_reload: "&cYou do not have permission to reload the plugin."
+
+player_not_found: "&cPlayer '{player}' is not online."
+toggle_self: "&aVoice interaction is now {state}."
+toggle_other: "&e{sender} changed your voice interaction to {state}."
+
+enabled: "&aenabled"
+disabled: "&cdisabled"
+
+reload_success: "&aConfiguration and messages reloaded."
+reload_failed: "&cReload failed. Check the server console."
